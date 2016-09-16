@@ -1,14 +1,12 @@
 # Use-Cases für Blockly-Logics-Editor aus Beiträgen und Fragen aus dem KNX-User-Forum:
 
 
-## kamikaze2508 15.09.2016
-[Frage zu Mail Plugin](https://knx-user-forum.de/forum/supportforen/smarthome-py/988417-frage-zu-mail-plugin#post988417) 
+## kamikaze2508 15.09.2016: [Frage zu Mail Plugin](https://knx-user-forum.de/forum/supportforen/smarthome-py/988417-frage-zu-mail-plugin#post988417) 
 
 Bei Änderung auf einem KNX Item eine eMail senden:
 
 
-## Max2612 14.09.2016
-[Verständnisproblem bei sunset/sunrise](https://knx-user-forum.de/forum/supportforen/smarthome-py/988158-verständnisproblem-bei-sunset-sunrise#post988158)
+## Max2612 14.09.2016: [Verständnisproblem bei sunset/sunrise](https://knx-user-forum.de/forum/supportforen/smarthome-py/988158-verständnisproblem-bei-sunset-sunrise#post988158)
 
 ich möchte in einer Logik 3 Zeiten unterscheiden. 
  1. Sonnenaufgang
@@ -16,14 +14,12 @@ ich möchte in einer Logik 3 Zeiten unterscheiden.
  3. Sonnenuntergang+6
 
 
-## pino 25.08.2016
-[Items ad wandler mcp3008](https://knx-user-forum.de/forum/supportforen/smarthome-py/980833-items-ad-wandler-mcp3008#post980833)
+## pino 25.08.2016: [Items ad wandler mcp3008](https://knx-user-forum.de/forum/supportforen/smarthome-py/980833-items-ad-wandler-mcp3008#post980833)
 
 ... möchte aus dem mcp3008 Sensor Daten direkt einen item angeben, so das man von dort aus eine logic oder was anderes damit machen kann...
 
 
-## 07.09.2016
-[Technische Alternative UVR16x2 mit CMI Temperaturen zum Bus übertragen](https://knx-user-forum.de/forum/supportforen/smarthome-py/985686-technische-alternative-uvr16x2-mit-cmi-temperaturen-zum-bus-übertragen#post985686)
+## 07.09.2016 : [Technische Alternative UVR16x2 mit CMI Temperaturen zum Bus übertragen](https://knx-user-forum.de/forum/supportforen/smarthome-py/985686-technische-alternative-uvr16x2-mit-cmi-temperaturen-zum-bus-übertragen#post985686)
 
 von URL http://user:password@cmi/schematic_files/3.cgi Daten erhalten:
 
@@ -40,10 +36,19 @@ von URL http://user:password@cmi/schematic_files/3.cgi Daten erhalten:
     <div id="pos9">Kollektor 9999.9 °C</div>
 `
 
-## psilo 09.09.2016 
-[odlinfo Plugin für Daten radioaktiver Strahlenbelastung in Deutschland](https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-für-daten-radioaktiver-strahlenbelastung-in-deutschland#post986480)
+## psilo 09.09.2016 : [odlinfo Plugin für Daten radioaktiver Strahlenbelastung in Deutschland](https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-für-daten-radioaktiver-strahlenbelastung-in-deutschland#post986480)
 
 ich schreibe gerade ein Mini-Plugin für die Strahlungsdaten von https://odlinfo.bfs.de
+
+
+## 20.08.2016 Jue: [Suche Plugin für SolarWorld eManager](https://knx-user-forum.de/forum/supportforen/smarthome-py/978478-suche-plugin-für-solarworld-emanager#post978478)
+
+ich suche ein Plugin für den eManager von Solarworld. Ich dachte das sich vielleicht ja schon mal jemand damit befasst hat und frag mal nach.
+
+ Alternativ würd ich mich auch um ein paar Tips oder Unterstützung beim erstellen einens solchen Plugins freuen. 
+
+**Aufgabe:** JSON Daten von der URL http://emanager/rest/solarworld/lpvm/powerAndBatteryData holen und auswerten.
+
 
 
 
