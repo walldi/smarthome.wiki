@@ -49,7 +49,10 @@ ich suche ein Plugin für den eManager von Solarworld. Ich dachte das sich viell
 
 **Aufgabe:** JSON Daten von der URL http://emanager/rest/solarworld/lpvm/powerAndBatteryData holen und auswerten.
 
+für json: mit der Requests Bibliothek bspw. so:
 
+    json_obj = response.json()
+    value=json_obj['StatesOfCharge']['ModeConverter'] 
 
 
 
