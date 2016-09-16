@@ -23,7 +23,6 @@ ich möchte in einer Logik 3 Zeiten unterscheiden.
 
 von URL http://user:password@cmi/schematic_files/3.cgi Daten erhalten:
 
-`
     <div id="pos1">Speicher unten 26.0 °C</div>
     <div id="pos1">Speicher mitte unten 33.9 °C</div>
     <div id="pos2">Speicher mitte oben 43.9 °C</div>
@@ -34,7 +33,7 @@ von URL http://user:password@cmi/schematic_files/3.cgi Daten erhalten:
     <div id="pos7">aussen 21.1 °C</div>
     <div id="pos8">Kaminofen 23.3 °C</div>
     <div id="pos9">Kollektor 9999.9 °C</div>
-`
+
 ---
 ## psilo 09.09.2016 : [odlinfo Plugin für Daten radioaktiver Strahlenbelastung in Deutschland](https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-für-daten-radioaktiver-strahlenbelastung-in-deutschland#post986480)
 
@@ -73,7 +72,6 @@ Einen Staubsauger mit Hilfe einer Web-Schnittstelle steuern und den Status ausle
 
 Geht sicher mit crontab in der item.conf. Aber als Blockly-Logik evtl. einfacher zu durchschauen?
 
-'
     [zeit]
     [[morgen_kinderbad]]
         type = bool
@@ -85,7 +83,7 @@ Geht sicher mit crontab in der item.conf. Aber als Blockly-Logik evtl. einfacher
         [[[standby]]]
             type = bool
             crontab = 30 6 * * = 1 | 0 16 * * = 0
-'
+
 
 ---
 
