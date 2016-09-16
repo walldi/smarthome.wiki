@@ -115,7 +115,12 @@ Außerdem möchte der Anwender per eMail informiert werden.
 
 ---
 
+## ..: [https://knx-user-forum.de/forum/supportforen/smarthome-py/30928-√-sqlite-db-aus-logic-auslesen?p=980968#post980968](SQLite db aus Logic auslesen)
 
+Verbrauchsstände aus Aufzeichnungen in der sqlite berechnen ist ein typischer Fall, den man abbilden können sollte:
+
+
+---
 
 
  
