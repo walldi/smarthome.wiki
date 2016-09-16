@@ -1,0 +1,53 @@
+# Use-Cases für Blockly-Logics-Editor aus Beiträgen und Fragen aus dem KNX-User-Forum:
+
+
+## kamikaze2508 15.09.2016
+[Frage zu Mail Plugin](https://knx-user-forum.de/forum/supportforen/smarthome-py/988417-frage-zu-mail-plugin#post988417) 
+
+Bei Änderung auf einem KNX Item eine eMail senden:
+
+
+## Max2612 14.09.2016
+[Verständnisproblem bei sunset/sunrise](https://knx-user-forum.de/forum/supportforen/smarthome-py/988158-verständnisproblem-bei-sunset-sunrise#post988158)
+
+ich möchte in einer Logik 3 Zeiten unterscheiden. 
+ 1. Sonnenaufgang
+ 2. Sonnenuntergang
+ 3. Sonnenuntergang+6
+
+
+## pino 25.08.2016
+[Items ad wandler mcp3008](https://knx-user-forum.de/forum/supportforen/smarthome-py/980833-items-ad-wandler-mcp3008#post980833)
+
+... möchte aus dem mcp3008 Sensor Daten direkt einen item angeben, so das man von dort aus eine logic oder was anderes damit machen kann...
+
+
+## 07.09.2016
+[Technische Alternative UVR16x2 mit CMI Temperaturen zum Bus übertragen](https://knx-user-forum.de/forum/supportforen/smarthome-py/985686-technische-alternative-uvr16x2-mit-cmi-temperaturen-zum-bus-übertragen#post985686)
+
+von URL http://user:password@cmi/schematic_files/3.cgi Daten erhalten:
+
+`
+    <div id="pos1">Speicher unten 26.0 °C</div>
+    <div id="pos1">Speicher mitte unten 33.9 °C</div>
+    <div id="pos2">Speicher mitte oben 43.9 °C</div>
+    <div id="pos3">Speicher oben 48.2 °C</div>
+    <div id="pos4">Brauchwasser 42.9 °C</div>
+    <div id="pos5">Vorlauf 26.1 °C</div>
+    <div id="pos6">Ruecklauf 24.6 °C</div>
+    <div id="pos7">aussen 21.1 °C</div>
+    <div id="pos8">Kaminofen 23.3 °C</div>
+    <div id="pos9">Kollektor 9999.9 °C</div>
+`
+
+## psilo 09.09.2016 
+[odlinfo Plugin für Daten radioaktiver Strahlenbelastung in Deutschland](https://knx-user-forum.de/forum/supportforen/smarthome-py/986480-odlinfo-plugin-für-daten-radioaktiver-strahlenbelastung-in-deutschland#post986480)
+
+ich schreibe gerade ein Mini-Plugin für die Strahlungsdaten von https://odlinfo.bfs.de
+
+
+
+
+
+
+
