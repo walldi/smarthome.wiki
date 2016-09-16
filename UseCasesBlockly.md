@@ -61,6 +61,14 @@ für json: mit der Requests Bibliothek bspw. so:
 
 ---
 
+## 07.09.2016 himself: [Hilfe bei erstellung eines Plugins](https://knx-user-forum.de/forum/supportforen/smarthome-py/985873-hilfe-bei-erstellung-eines-plugins#post985873)
+
+Einen Staubsauger mit Hilfe einer Web-Schnittstelle steuern und den Status auslesen:
+
+---
+
+ 
+
 
 
 
