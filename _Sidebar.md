@@ -9,6 +9,7 @@
    * [[Plugins|Plugins]]
    * [[Logiken|Logic]]
       * [[Beispiele|Logik-Beispiele]]
+      * [[Blockly-Logik-Editor Beispiele|UseCasesBlockly]]
    * [[Logging (ab 1.2)|Logging]]
 * [[Fehlersuche|SolveProblems]]
 * [[FAQ|FAQ]]
