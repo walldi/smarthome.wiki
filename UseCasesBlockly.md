@@ -67,6 +67,29 @@ Einen Staubsauger mit Hilfe einer Web-Schnittstelle steuern und den Status ausle
 
 ---
 
+## 31.08.2016 ide71: [Frage zu crontab in Verbindung mit eval](https://knx-user-forum.de/forum/supportforen/smarthome-py/983543-frage-zu-crontab-in-verbindung-mit-eval#post983543)
+
+... Morgens soll ab 6:30 Uhr der Rolladen hochgehen, wenn jemand das Bad betritt, spätestens aber um 9 Uhr. Die KO 9/0/4 steuert die Beschattung der Wetterstation. Ab 16 Uhr soll die Beschattung deaktiviert werden (mit Sonneruntergang geht dann der Rolladen runter). ...
+
+Geht sicher mit crontab in der item.conf. Aber als Blockly-Logik evtl. einfacher zu durchschauen?
+
+'
+    [zeit]
+    [[morgen_kinderbad]]
+        type = bool
+        knx_dpt = 1
+        knx_send = 9/0/4
+        crontab = 0 16 * * = 0 | 0 9 * *  = 1
+        eval = True if sh.zeit.morgen_kinderbad.standby() == True and sh.og.kinderbad.bwm() == True else None
+        eval_trigger = zeit.morgen_kinderbad.standby | og.kinderbad.bwm
+        [[[standby]]]
+            type = bool
+            crontab = 30 6 * * = 1 | 0 16 * * = 0
+'
+
+---
+
+
  
 
 
