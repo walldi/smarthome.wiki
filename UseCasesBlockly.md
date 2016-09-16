@@ -87,6 +87,36 @@ Geht sicher mit crontab in der item.conf. Aber als Blockly-Logik evtl. einfacher
 
 ---
 
+## 21.01.2014 Shai: [SmartVISU PageCache löschen per Logic ](https://knx-user-forum.de/forum/supportforen/smarthome-py/33366-smartvisu-pagecache-löschen-per-logic#post33366)
+
+Ist vielleicht nicht mehr ganz der typische Anwendungsfall einer Logik, die jemandem Einfällt, der wenig Python-Kenntnisse hat. Aber als Grenzfall der Anwendbarkeit sollte man es probieren:
+
+**Aufgabe**: einen externen Prozess Prozess starten und auswerten:
+ 
+    process = subprocess.Popen( "/usr/bin/git pull" , cwd = os.path.dirname( '/var/www/pages/bernau/' ), 
+                        shell = True, stdout = subprocess.PIPE, stderr = subprocess.PIPE )
+    (out, error) = process.communicate()
+    logger.error(str(error)) 
+    logger.info(str(out))
+
+
+---
+
+## 27.08.2016 Pimpi: [smarthome.py setzt ssh-Befehl ab](https://knx-user-forum.de/forum/supportforen/smarthome-py/981409-smarthome-py-setzt-ssh-befehl-ab#post981409)
+
+... ist ein ähnlicher Fall, bei dem ein Shell-Kommando beim Betätigen eines Schalters ausgeführt werden soll:
+Außerdem möchte der Anwender per eMail informiert werden.
+
+    subprocess.call(`/usr/bin/ssh 192.168.178.87 -p 22 -l root '/sbin/init 0' >> /tmp/test.log`)
+
+    if trigger['value'] == False:        
+        sh.mail(email_to, 'SCENE TV_ON_OFF DEACTIVATED', 'ALARMELDUNG EG WINDOW OPEN ' + itemname) 
+
+
+---
+
+
+
 
  
 
